@@ -13,3 +13,15 @@
 .team h3{font:400 clamp(34px,3.4vw,50px)/1.08 'Libre Caslon Display',Georgia,serif;letter-spacing:-.025em}
 .team strong{color:var(--ink);font-weight:600}
 @media(max-width:780px){.team{display:block;padding-top:28px}.team h3{margin-bottom:20px}}
+.booking{max-width:22rem;min-width:0;overflow-wrap:anywhere}.booking a:focus-visible{outline-color:var(--lime)}
+
+#privacy{display:none;background:var(--mist);scroll-margin:0;overflow-wrap:anywhere}
+#privacy:target{display:block}
+#privacy .wrap{display:grid;grid-template-columns:2fr 3fr;gap:6vw;padding-block:clamp(40px,6vw,84px)}
+#privacy h2{font-size:clamp(38px,4vw,56px);margin:20px 0}
+#privacy h3{font-size:1.25rem;font-weight:600;margin:1.6em 0 .4em}
+#privacy .small{margin-bottom:24px}
+#privacy a,.policy-link{text-decoration:underline;text-underline-offset:3px}
+.policy-link{font-size:14px}
+@media(max-width:800px){#privacy .wrap{grid-template-columns:1fr;gap:28px}footer{flex-wrap:wrap}}
+@media print{#privacy{display:block}}
