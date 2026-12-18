@@ -25,3 +25,4 @@
 .policy-link{font-size:14px}
 @media(max-width:800px){#privacy .wrap{grid-template-columns:1fr;gap:28px}footer{flex-wrap:wrap}}
 @media print{#privacy{display:block}}
+.offers .price{display:block;font-size:15px;line-height:1.5;color:var(--ivory);margin:-6px 0 16px}.offers .price strong{font-weight:600;white-space:nowrap}
